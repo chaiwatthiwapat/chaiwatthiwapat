@@ -8,6 +8,8 @@
 
 Second <a href="https://github.com/z99natza" target="_blank">Repository</a>
 
+![koko](https://github-readme-stats-eight-theta.vercel.app/api?username=chaiwatthiwapat&show_icons=true&theme=nightowl&count_private=true)
+
 ```text
 About Me
 Thai software developer with 5y+ of experience, born in 2002 Male.
