@@ -8,7 +8,7 @@
 
 Second <a href="https://github.com/z99natza" target="_blank">Repository</a>
 
-![koko](https://github-readme-stats-eight-theta.vercel.app/api?username=chaiwatthiwapat&show_icons=true&theme=nightowl&count_private=true)
+![My Programming Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chaiwatthiwapat&layout=compact&langs_count=8&theme=vue-dark&custom_title=Programming%20Languages)
 
 ```text
 About Me
