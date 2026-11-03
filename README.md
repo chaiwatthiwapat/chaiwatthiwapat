@@ -5,15 +5,18 @@
 ![PHP](https://img.shields.io/badge/PHP-2D333B?style=flat&logo=php&logoColor=777BB4)
 ![React](https://img.shields.io/badge/React-2D333B?style=flat&logo=react&logoColor=61DAFB)
 
-
 Second <a href="https://github.com/z99natza" target="_blank">Repository</a>
 
-![My Programming Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chaiwatthiwapat&layout=compact&langs_count=8&theme=vue-dark&custom_title=Programming%20Languages)
+![langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=chaiwatthiwapat&layout=compact&langs_count=8&theme=nightowl)
 
 ```text
 About Me
-Thai software developer with 5y+ of experience, born in 2002 Male.
+- Thai software developer with 5y+ of experience, born in 2002 Male.
 
-Learning & Building
-AI, RAG/vector, customizing Linux, creating tools
+Personal Interests
+- Anime, Game, Programming, Linux, Math, 2D
+- AI, RAG/vector, customizing Linux, creating tools
 ```
+<p align="left">
+ <img src="https://komarev.com/ghpvc/?username=chaiwatthiwapat&style=flat-square"/>
+</p>
