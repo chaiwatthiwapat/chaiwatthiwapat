@@ -3,6 +3,7 @@
 ![Neovim](https://img.shields.io/badge/Neovim-2D333B?style=flat&logo=neovim&logoColor=57A143)
 ![Rust](https://img.shields.io/badge/Rust-2D333B?style=flat&logo=rust&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-2D333B?style=flat&logo=php&logoColor=777BB4)
+![TypeScript](https://img.shields.io/badge/TypeScript-2D333B?style=flat&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-2D333B?style=flat&logo=react&logoColor=61DAFB)
 
 Second <a href="https://github.com/z99natza" target="_blank">Repository</a>
