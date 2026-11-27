@@ -10,7 +10,7 @@ Second <a href="https://github.com/z99natza" target="_blank">Repository</a>
 
 ```text
 About Me
-- Thai software developer with 5y+ of experience, born in 2002 Male.
+- Thai full-stack developer with 5y+ of experience, born in 2002 Male.
 
 Personal Interests
 - Anime, Game, Programming, Linux, Math, 2D
